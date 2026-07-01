@@ -1,0 +1,15 @@
+:root {
+  --color-background: #ffffff;
+  --color-surface: #f6f8fc;
+  --color-surface-alt: #eef3fb;
+  --color-border: rgba(16, 34, 72, 0.12);
+  --color-text: #162b57;
+  --color-text-muted: #62708f;
+  --color-navy: #17356f;
+  --color-navy-deep: #0b214e;
+  --color-gold: #f1b74b;
+  --color-gold-deep: #d99a20;
+  --color-accent: #21468b;
+  --color-success: #22c55e;
+  --color-white: #ffffff;
+}

@@ -1,0 +1,40 @@
+export const site = {
+  name: "The LEGENDS School",
+  shortName: "The LEGENDS",
+  tagline: "Nurturing Minds. Building Futures.",
+  contact: {
+    phone: "+92 98765 43210",
+    email: "info@legends.edu.pk",
+  },
+  nav: [
+    "Home",
+    "About Us",
+    "Academics",
+    "Admissions",
+    "Faculty",
+    "Gallery",
+    "News & Events",
+    "Downloads",
+    "Contact",
+  ],
+  highlights: [
+    { title: "Academics", description: "Curriculum, classes & more", icon: "book" },
+    { title: "Admissions", description: "Process, eligibility & fees", icon: "user-plus" },
+    { title: "Student Life", description: "Clubs, activities & facilities", icon: "users" },
+    { title: "Achievements", description: "Awards, results & success", icon: "trophy" },
+    { title: "Faculty", description: "Our experienced educators", icon: "teacher" },
+    { title: "Contact Us", description: "Get in touch with us", icon: "mail" },
+  ],
+  stats: [
+    { value: "25+", label: "Years of Excellence", icon: "calendar" },
+    { value: "1200+", label: "Happy Students", icon: "students" },
+    { value: "85+", label: "Qualified Teachers", icon: "graduation" },
+    { value: "2", label: "Campuses", icon: "building" },
+  ],
+  events: [
+    { day: "25", month: "MAY", title: "Annual Sports Day", time: "8:00 AM - 2:00 PM", place: "School Playground" },
+    { day: "05", month: "JUN", title: "Parent Teacher Meeting", time: "10:00 AM - 1:00 PM", place: "Seminar Hall" },
+    { day: "15", month: "JUN", title: "Science Exhibition", time: "9:00 AM - 3:00 PM", place: "School Auditorium" },
+    { day: "30", month: "JUN", title: "Investiture Ceremony", time: "11:00 AM - 1:00 PM", place: "Main Auditorium" },
+  ],
+} as const;
