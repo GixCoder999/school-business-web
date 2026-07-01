@@ -47,11 +47,11 @@ export function Header() {
           <div className="header__right">
             <div className="header__meta">
               <div className="portals-links flex sm:flex-col md:flex-row lg:flex-row gap-1">
-                <a href="https://sms-prototype.vercel.app/">Parent Portal</a>
+                <a href="https://sms-prototype-seven.vercel.app/">Parent Portal</a>
                 <div>|</div>
-                <a href="https://sms-prototype.vercel.app/">Teacher Portal</a>
+                <a href="https://sms-prototype-seven.vercel.app/">Teacher Portal</a>
                 <div>|</div>
-                <a href="https://sms-prototype.vercel.app/">Admin Portal</a>
+                <a href="https://sms-prototype-seven.vercel.app/">Admin Portal</a>
               </div>
               <a href={`tel:${site.contact.phone.replace(/\s/g, "")}`} className="meta-link">
                 <Icon name="phone" className="icon icon--tiny" />
