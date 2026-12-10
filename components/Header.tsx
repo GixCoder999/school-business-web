@@ -16,7 +16,7 @@ export function Header() {
         {/* logo */}
         <a className="flex sm:flex-col lg:flex-row gap-4 lg:gap-4 items-center">
           <div className="brand__crest">
-            <span>E</span>
+            <span>{site.letter}</span>
           </div>
           <div className="brand__text">
             <span className="brand__name">{site.shortName}</span>
@@ -35,7 +35,7 @@ export function Header() {
         {/* Desktop Header */}
         <a className="hidden md:flex sm:flex-col lg:flex-row gap-4 lg:gap-4 items-center">
           <div className="brand__crest">
-            <span>E</span>
+            <span>{site.letter}</span>
           </div>
           <div className="brand__text">
             <span className="brand__name">{site.shortName}</span>

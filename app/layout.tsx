@@ -1,10 +1,11 @@
+import { site } from "@/lib/site";
 import "./globals.css";
 import { Header } from "@/components/Header";
 import Footer from "@/components/Footer";
 
 export const metadata = {
-  title: "The LEGENDS School",
-  description: "Official homepage for The LEGENDS School.",
+  title: site.name,
+  description: `Official homepage for ${site.name}.`,
 };
 
 export default function RootLayout({

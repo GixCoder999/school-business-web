@@ -1,10 +1,11 @@
 export const site = {
-  name: "The LEGENDS School",
-  shortName: "The LEGENDS",
+  name: "The MILESTONE Academy",
+  shortName: "The MILESTONE",
   tagline: "Nurturing Minds. Building Futures.",
+  letter: "M",
   contact: {
     phone: "+92 98765 43210",
-    email: "info@legends.edu.pk",
+    email: "info@milestone.edu.pk",
   },
   nav: [
     "Home",
